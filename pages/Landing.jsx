@@ -29,17 +29,17 @@ function Landing() {
                 <h2 className="section-title text-center">Safety At Your Fingertips</h2>
                 <div className="features-grid">
                     <div className="feature-card glass">
-                        <div className="feature-icon bg-pink">📍</div>
+                        <div className="feature-icon bg-pink"></div>
                         <h3>Real-Time Location</h3>
                         <p>Share your live location securely with verified friends and trusted contacts.</p>
                     </div>
                     <div className="feature-card glass">
-                        <div className="feature-icon bg-orange">🚨</div>
+                        <div className="feature-icon bg-orange"></div>
                         <h3>Instant Alerts</h3>
                         <p>Trigger discreet emergency alerts that notify nearby users within seconds.</p>
                     </div>
                     <div className="feature-card glass">
-                        <div className="feature-icon bg-purple">🛡️</div>
+                        <div className="feature-icon bg-purple"></div>
                         <h3>Verified Community</h3>
                         <p>Every user requires ID and facial verification to keep our network absolutely safe.</p>
                     </div>
@@ -65,7 +65,7 @@ function Landing() {
                         <div className="app-mockup glass pulse-animation">
                             <div className="mockup-header">SafeHer Network</div>
                             <div className="mockup-map"></div>
-                            <div className="mockup-alert">🆘 Panic</div>
+                            <div className="mockup-alert"> Panic</div>
                         </div>
                     </div>
                 </div>

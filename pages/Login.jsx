@@ -31,7 +31,7 @@ function Login() {
             <div className="auth-container">
                 <div className="auth-header">
                     <div className="auth-logo gradient-text">SafeHer</div>
-                    <p className="auth-subtitle">Welcome back, stay safe 💕</p>
+                    <p className="auth-subtitle">Welcome back, stay safe </p>
                 </div>
 
                 <div className="auth-card">

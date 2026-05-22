@@ -153,7 +153,7 @@ function Register() {
                             disabled={loading}
                             id="register-btn"
                         >
-                            {loading ? 'Creating Account...' : '🛡️ Create Account'}
+                            {loading ? 'Creating Account...' : 'Create Account'}
                         </button>
                     </form>
                 </div>

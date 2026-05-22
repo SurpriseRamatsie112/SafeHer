@@ -18,7 +18,7 @@ function Profile() {
                     <div style={{ marginTop: 'var(--space-3)' }}>
                         <StatusBadge
                             status={isVerified ? 'verified' : 'unverified'}
-                            label={isVerified ? '✅ Verified' : '⏳ Unverified'}
+                            label={isVerified ? 'Verified' : '⏳ Unverified'}
                         />
                     </div>
                 </div>
@@ -41,7 +41,7 @@ function Profile() {
                 {!isVerified && (
                     <div className="card animate-fade-in" style={{ marginBottom: 'var(--space-4)', background: 'linear-gradient(145deg, var(--pink-50), var(--pink-100))', borderColor: 'var(--pink-200)' }}>
                         <div style={{ display: 'flex', alignItems: 'center', gap: 'var(--space-3)' }}>
-                            <span style={{ fontSize: '2rem' }}>🛡️</span>
+                            <span style={{ fontSize: '2rem' }}></span>
                             <div>
                                 <h3 style={{ fontSize: 'var(--font-base)', fontWeight: 700, color: 'var(--gray-900)' }}>
                                     Complete Your Verification

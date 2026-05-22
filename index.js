@@ -139,8 +139,8 @@ function calculateDistance(lat1, lng1, lat2, lng2) {
 // Start server
 const PORT = process.env.PORT || 3001;
 server.listen(PORT, () => {
-    console.log(`🛡️  SafeHer API running on port ${PORT}`);
-    console.log(`📡 Socket.IO ready for real-time connections`);
+    console.log(`SafeHer API running on port ${PORT}`);
+    console.log(`Socket.IO ready for real-time connections`);
 });
 
 module.exports = { app, server, io };

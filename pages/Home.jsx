@@ -86,10 +86,10 @@ function Home() {
             setActiveAlert(alertType);
 
             const messages = {
-                danger: '🚨 Danger alert sent to nearby users!',
-                unsafe: '⚠️ Unsafe alert sent to nearby users.',
-                safe: '✅ You are marked as safe.',
-                police: '🚔 Police contacted. Nearby users alerted.',
+                danger: ' Danger alert sent to nearby users!',
+                unsafe: ' Unsafe alert sent to nearby users.',
+                safe: ' You are marked as safe.',
+                police: ' Police contacted. Nearby users alerted.',
             };
             setToast({ type: alertType, message: messages[alertType] });
 
@@ -122,7 +122,7 @@ function Home() {
                     fontSize: 'var(--font-sm)',
                     fontWeight: 500,
                 }}>
-                    ⚠️ Complete your <a href="/verify" style={{ color: 'white', textDecoration: 'underline', fontWeight: 700 }}>verification</a> to access all safety features
+                    Complete your <a href="/verify" style={{ color: 'white', textDecoration: 'underline', fontWeight: 700 }}>verification</a> to access all safety features
                 </div>
             )}
 
