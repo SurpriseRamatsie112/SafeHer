@@ -3,6 +3,7 @@ const express = require('express');
 const cors = require('cors');
 const http = require('http');
 const { Server } = require('socket.io');
+const path = require('path');
 require('dotenv').config();
 
 const authRoutes = require('./routes/auth');
@@ -38,6 +39,20 @@ app.use('/api/auth', authRoutes);
 app.use('/api/alerts', verifyToken, alertRoutes);
 app.use('/api/verify', verifyToken, verificationRoutes);
 app.use('/api/users', verifyToken, userRoutes);
+
+// Serve frontend in production
+if (process.env.NODE_ENV === 'production') {
+    app.use(express.static(path.join(__dirname, 'dist')));
+    
+    // For any other routes, serve index.html (client-side routing)
+    app.get('*', (req, res) => {
+        // Prevent API routes from returning HTML if not caught by earlier handlers
+        if (req.path.startsWith('/api/')) {
+            return res.status(404).json({ error: 'API route not found' });
+        }
+        res.sendFile(path.join(__dirname, 'dist', 'index.html'));
+    });
+}
 
 // Socket.IO — Real-time location & alert broadcasting
 const connectedUsers = new Map();

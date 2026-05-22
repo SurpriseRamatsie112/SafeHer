@@ -31,7 +31,7 @@ function Navbar() {
 
             {user ? (
                 <div className="navbar-links">
-                    <Link to="/" className={`navbar-link ${isActive('/') ? 'active' : ''}`}>
+                    <Link to="/dashboard" className={`navbar-link ${isActive('/dashboard') ? 'active' : ''}`}>
                         🗺️ Map
                     </Link>
                     {!profile?.verified && (
