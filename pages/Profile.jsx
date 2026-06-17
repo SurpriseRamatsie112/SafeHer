@@ -18,7 +18,7 @@ function Profile() {
                     <div style={{ marginTop: 'var(--space-3)' }}>
                         <StatusBadge
                             status={isVerified ? 'verified' : 'unverified'}
-                            label={isVerified ? 'Verified' : '⏳ Unverified'}
+                            label={isVerified ? 'Verified' : ' Unverified'}
                         />
                     </div>
                 </div>

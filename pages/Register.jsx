@@ -50,7 +50,7 @@ function Register() {
             <div className="auth-container">
                 <div className="auth-header">
                     <div className="auth-logo gradient-text">SafeHer</div>
-                    <p className="auth-subtitle">Join the safety community 🛡️</p>
+                    <p className="auth-subtitle">Join the safety community</p>
                 </div>
 
                 <div className="auth-card">

@@ -1,21 +1,57 @@
 /* ============================================
-   SafeHer Design System — Pink Theme Tokens
+   SafeHer Design System — Green / Purple / Orange Theme
    ============================================ */
 
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
 
 :root {
-  /* ── Pink Palette ── */
-  --pink-50:  #FFF0F5;
-  --pink-100: #FFE4EF;
-  --pink-200: #FFCCE0;
-  --pink-300: #FFB3D1;
-  --pink-400: #FF8ABB;
-  --pink-500: #FF5FA0;
-  --pink-600: #F2388A;
-  --pink-700: #D91A6E;
-  --pink-800: #B01058;
-  --pink-900: #8A0D45;
+  /* ── Green Palette ── */
+  --green-50:  #ECFDF5;
+  --green-100: #D1FAE5;
+  --green-200: #A7F3D0;
+  --green-300: #6EE7B7;
+  --green-400: #34D399;
+  --green-500: #10B981;
+  --green-600: #059669;
+  --green-700: #047857;
+  --green-800: #065F46;
+  --green-900: #064E3B;
+
+  /* ── Purple Palette ── */
+  --purple-50:  #F5F3FF;
+  --purple-100: #EDE9FE;
+  --purple-200: #DDD6FE;
+  --purple-300: #C4B5FD;
+  --purple-400: #A78BFA;
+  --purple-500: #8B5CF6;
+  --purple-600: #7C3AED;
+  --purple-700: #6D28D9;
+  --purple-800: #5B21B6;
+  --purple-900: #4C1D95;
+
+  /* ── Orange Palette ── */
+  --orange-50:  #FFF7ED;
+  --orange-100: #FFEDD5;
+  --orange-200: #FED7AA;
+  --orange-300: #FDBA74;
+  --orange-400: #FB923C;
+  --orange-500: #F97316;
+  --orange-600: #EA580C;
+  --orange-700: #C2410C;
+  --orange-800: #9A3412;
+  --orange-900: #7C2D12;
+
+  /* ── Legacy pink mapping (kept for non-landing pages) ── */
+  --pink-50:  var(--green-50);
+  --pink-100: var(--green-100);
+  --pink-200: var(--green-200);
+  --pink-300: var(--green-300);
+  --pink-400: var(--green-400);
+  --pink-500: var(--green-500);
+  --pink-600: var(--green-600);
+  --pink-700: var(--green-700);
+  --pink-800: var(--green-800);
+  --pink-900: var(--green-900);
 
   /* ── Alert Colors ── */
   --danger-red:    #FF3B5C;
@@ -79,20 +115,22 @@
   --shadow-md:  0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
   --shadow-lg:  0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
   --shadow-xl:  0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
-  --shadow-glow: 0 0 20px rgba(255, 95, 160, 0.3);
-  --shadow-glow-strong: 0 0 40px rgba(255, 95, 160, 0.5);
+  --shadow-glow: 0 0 20px rgba(16, 185, 129, 0.3);
+  --shadow-glow-strong: 0 0 40px rgba(16, 185, 129, 0.5);
 
   /* ── Glassmorphism ── */
-  --glass-bg: rgba(255, 255, 255, 0.15);
-  --glass-border: rgba(255, 255, 255, 0.25);
+  --glass-bg: rgba(255, 255, 255, 0.12);
+  --glass-border: rgba(255, 255, 255, 0.2);
   --glass-blur: blur(20px);
 
   /* ── Gradients ── */
-  --gradient-primary: linear-gradient(135deg, var(--pink-500), var(--pink-700));
-  --gradient-hero: linear-gradient(135deg, #FF5FA0, #D91A6E, #8A0D45);
-  --gradient-card: linear-gradient(145deg, rgba(255, 240, 245, 0.9), rgba(255, 204, 224, 0.6));
+  --gradient-primary: linear-gradient(135deg, var(--green-500), var(--purple-600));
+  --gradient-hero: linear-gradient(135deg, #10B981, #7C3AED, #F97316);
+  --gradient-card: linear-gradient(145deg, rgba(236, 253, 245, 0.9), rgba(237, 233, 254, 0.6));
   --gradient-danger: linear-gradient(135deg, #FF3B5C, #E6304F);
   --gradient-safe: linear-gradient(135deg, #34D399, #2BC08A);
+  --gradient-alert: linear-gradient(135deg, #FF3B5C, #E6304F);
+  --gradient-page: linear-gradient(135deg, var(--green-500) 0%, var(--purple-600) 50%, var(--orange-500) 100%);
 
   /* ── Transitions ── */
   --transition-fast: 150ms ease;

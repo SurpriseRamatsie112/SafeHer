@@ -28,7 +28,7 @@ function Verification() {
 
                 <div style={{ textAlign: 'center', marginTop: 'var(--space-8)', padding: 'var(--space-4)', background: 'var(--pink-50)', borderRadius: 'var(--radius-xl)' }}>
                     <p style={{ fontSize: 'var(--font-xs)', color: 'var(--gray-500)' }}>
-                        🔒 Your data is encrypted and processed securely using Microsoft Azure AI services.
+                        Your data is encrypted and processed securely using Microsoft Azure AI services.
                         <br />
                         We never share your personal information with third parties.
                     </p>

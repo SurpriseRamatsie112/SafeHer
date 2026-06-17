@@ -10,7 +10,7 @@ function NearbyUsers({ users = [], isOpen, onToggle }) {
                 title="Nearby verified users"
                 id="nearby-toggle"
             >
-                👥
+                N
             </button>
 
             <div className={`nearby-panel ${isOpen ? 'open' : ''}`}>
@@ -25,7 +25,7 @@ function NearbyUsers({ users = [], isOpen, onToggle }) {
 
                 {users.length === 0 ? (
                     <div style={{ textAlign: 'center', padding: 'var(--space-8) 0', color: 'var(--gray-400)' }}>
-                        <div style={{ fontSize: '2rem', marginBottom: 'var(--space-2)' }}>🔍</div>
+                        <div style={{ fontSize: '2rem', marginBottom: 'var(--space-2)' }}>--</div>
                         <p style={{ fontSize: 'var(--font-sm)' }}>No verified users nearby</p>
                     </div>
                 ) : (

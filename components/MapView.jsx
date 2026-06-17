@@ -62,7 +62,7 @@ function MapView({ nearbyUsers = [], alerts = [], onMarkerClick }) {
         return (
             <div className="map-wrapper" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'linear-gradient(135deg, var(--pink-50), var(--pink-100))' }}>
                 <div style={{ textAlign: 'center', padding: '2rem' }}>
-                    <div style={{ fontSize: '3rem', marginBottom: '1rem' }}>🗺️</div>
+                    <div style={{ fontSize: '3rem', marginBottom: '1rem' }}></div>
                     <h3 style={{ color: 'var(--gray-700)', marginBottom: '0.5rem' }}>Map Loading</h3>
                     <p style={{ color: 'var(--gray-500)', fontSize: '0.875rem' }}>
                         Configure your Google Maps API key to enable the map.<br />

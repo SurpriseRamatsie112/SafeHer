@@ -5,7 +5,7 @@ const ALERT_TYPES = [
     {
         id: 'danger',
         label: 'Danger',
-        icon: '🚨',
+        icon: '!',
         className: 'danger',
         description: 'I am in immediate danger. Alert all nearby verified users now.',
         confirmText: 'Send Danger Alert',
@@ -13,7 +13,7 @@ const ALERT_TYPES = [
     {
         id: 'unsafe',
         label: 'Unsafe',
-        icon: '⚠️',
+        icon: '!',
         className: 'unsafe',
         description: 'I feel unsafe in my current situation. Notify nearby users.',
         confirmText: 'Send Unsafe Alert',
@@ -21,7 +21,7 @@ const ALERT_TYPES = [
     {
         id: 'safe',
         label: "I'm Safe",
-        icon: '✅',
+        icon: '~',
         className: 'safe',
         description: 'Let others know you are safe. This will clear any active alerts.',
         confirmText: 'Confirm Safe',
@@ -29,7 +29,7 @@ const ALERT_TYPES = [
     {
         id: 'police',
         label: 'Police',
-        icon: '🚔',
+        icon: 'P',
         className: 'police',
         description: 'Contact the police and alert nearby users of an emergency.',
         confirmText: 'Contact Police',

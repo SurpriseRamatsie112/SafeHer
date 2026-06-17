@@ -10,10 +10,10 @@
     right: 0;
     z-index: 1000;
     padding: var(--space-3) var(--space-4);
-    background: rgba(255, 240, 245, 0.85);
+    background: rgba(236, 253, 245, 0.85);
     backdrop-filter: var(--glass-blur);
     -webkit-backdrop-filter: var(--glass-blur);
-    border-bottom: 1px solid var(--pink-100);
+    border-bottom: 1px solid var(--green-100);
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -25,12 +25,29 @@
     gap: var(--space-2);
     font-size: var(--font-xl);
     font-weight: 700;
-    color: var(--pink-700);
+    color: var(--gray-900);
+    text-decoration: none;
 }
 
-.navbar-brand svg {
-    width: 32px;
-    height: 32px;
+.navbar-logo-img {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+}
+
+.brand-text {
+    display: flex;
+    align-items: baseline;
+}
+
+.brand-safe {
+    color: #10B981;
+    font-weight: 800;
+}
+
+.brand-her {
+    color: #4F18D6;
+    font-weight: 800;
 }
 
 .navbar-links {
@@ -50,8 +67,8 @@
 
 .navbar-link:hover,
 .navbar-link.active {
-    color: var(--pink-600);
-    background: var(--pink-100);
+    color: var(--green-600);
+    background: var(--green-100);
 }
 
 .navbar-avatar {
@@ -80,7 +97,7 @@
     align-items: center;
     justify-content: center;
     padding: var(--space-4);
-    background: linear-gradient(135deg, var(--pink-50) 0%, var(--pink-100) 50%, var(--pink-200) 100%);
+    background: linear-gradient(135deg, var(--green-50) 0%, var(--green-100) 50%, var(--purple-100) 100%);
 }
 
 .auth-container {
@@ -110,7 +127,7 @@
     border-radius: var(--radius-2xl);
     padding: var(--space-8);
     box-shadow: var(--shadow-xl);
-    border: 1px solid var(--pink-100);
+    border: 1px solid var(--green-100);
 }
 
 .auth-card h2 {
@@ -179,7 +196,7 @@
     background: rgba(255, 255, 255, 0.92);
     backdrop-filter: var(--glass-blur);
     -webkit-backdrop-filter: var(--glass-blur);
-    border-top: 1px solid var(--pink-100);
+    border-top: 1px solid var(--green-100);
     border-radius: var(--radius-2xl) var(--radius-2xl) 0 0;
     box-shadow: 0 -4px 30px rgba(0, 0, 0, 0.08);
     animation: slideUp 0.4s ease;
@@ -321,7 +338,7 @@
     background: rgba(255, 255, 255, 0.92);
     backdrop-filter: var(--glass-blur);
     -webkit-backdrop-filter: var(--glass-blur);
-    border-left: 1px solid var(--pink-100);
+    border-left: 1px solid var(--green-100);
     overflow-y: auto;
     padding: var(--space-4);
     transform: translateX(100%);
@@ -364,7 +381,7 @@
 }
 
 .nearby-user:hover {
-    background: var(--pink-50);
+    background: var(--green-50);
 }
 
 .nearby-user-avatar {
@@ -376,7 +393,7 @@
     align-items: center;
     justify-content: center;
     font-weight: 600;
-    color: var(--pink-700);
+    color: var(--green-700);
     font-size: var(--font-sm);
     flex-shrink: 0;
 }
@@ -404,7 +421,7 @@
 .verification-page {
     padding-top: 80px;
     min-height: 100vh;
-    background: linear-gradient(180deg, var(--pink-50) 0%, var(--white) 100%);
+    background: linear-gradient(180deg, var(--green-50) 0%, var(--white) 100%);
 }
 
 .verification-container {
@@ -492,24 +509,24 @@
 .webcam-face-guide {
     width: 200px;
     height: 240px;
-    border: 3px dashed var(--pink-400);
+    border: 3px dashed var(--purple-400);
     border-radius: 50%;
     opacity: 0.6;
 }
 
 .upload-zone {
-    border: 2px dashed var(--pink-300);
+    border: 2px dashed var(--green-300);
     border-radius: var(--radius-xl);
     padding: var(--space-10);
     text-align: center;
     cursor: pointer;
     transition: all var(--transition-base);
-    background: var(--pink-50);
+    background: var(--green-50);
 }
 
 .upload-zone:hover {
-    border-color: var(--pink-500);
-    background: var(--pink-100);
+    border-color: var(--green-500);
+    background: var(--green-100);
 }
 
 .upload-zone-icon {
@@ -532,7 +549,7 @@
 .profile-page {
     padding-top: 80px;
     min-height: 100vh;
-    background: linear-gradient(180deg, var(--pink-50) 0%, var(--white) 100%);
+    background: linear-gradient(180deg, var(--green-50) 0%, var(--white) 100%);
 }
 
 .profile-container {
@@ -585,13 +602,13 @@
     padding: var(--space-4);
     background: var(--white);
     border-radius: var(--radius-xl);
-    border: 1px solid var(--pink-100);
+    border: 1px solid var(--green-100);
 }
 
 .profile-stat-value {
     font-size: var(--font-2xl);
     font-weight: 700;
-    color: var(--pink-600);
+    color: var(--green-600);
 }
 
 .profile-stat-label {
@@ -697,7 +714,7 @@
         bottom: 160px;
         height: 50vh;
         border-left: none;
-        border-top: 1px solid var(--pink-100);
+        border-top: 1px solid var(--green-100);
         border-radius: var(--radius-2xl) var(--radius-2xl) 0 0;
         transform: translateY(100%);
     }

@@ -101,15 +101,15 @@ function VerificationFlow({ onComplete }) {
             {/* Steps indicator */}
             <div className="verification-steps">
                 <div className={`verification-step ${step === 1 ? 'active' : step > 1 ? 'completed' : 'pending'}`}>
-                    <div className="verification-step-number">{step > 1 ? '✓' : '1'}</div>
+                    <div className="verification-step-number">{step > 1 ? 'V' : '1'}</div>
                 </div>
                 <div className={`verification-step-line ${step > 1 ? 'completed' : ''}`} />
                 <div className={`verification-step ${step === 2 ? 'active' : step > 2 ? 'completed' : 'pending'}`}>
-                    <div className="verification-step-number">{step > 2 ? '✓' : '2'}</div>
+                    <div className="verification-step-number">{step > 2 ? 'V' : '2'}</div>
                 </div>
                 <div className={`verification-step-line ${step > 2 ? 'completed' : ''}`} />
                 <div className={`verification-step ${step === 3 ? 'completed' : 'pending'}`}>
-                    <div className="verification-step-number">{step === 3 ? '✓' : '3'}</div>
+                    <div className="verification-step-number">{step === 3 ? 'V' : '3'}</div>
                 </div>
             </div>
 
@@ -130,7 +130,7 @@ function VerificationFlow({ onComplete }) {
             {step === 1 && (
                 <div className="card animate-fade-in">
                     <h3 style={{ fontSize: 'var(--font-xl)', fontWeight: 700, marginBottom: 'var(--space-2)' }}>
-                        📸 Face Verification
+                        Face Verification
                     </h3>
                     <p style={{ color: 'var(--gray-500)', fontSize: 'var(--font-sm)', marginBottom: 'var(--space-4)' }}>
                         Take a clear photo of your face. Make sure you're in a well-lit area.
@@ -148,11 +148,11 @@ function VerificationFlow({ onComplete }) {
                             <div style={{ display: 'flex', gap: 'var(--space-3)', marginTop: 'var(--space-4)' }}>
                                 {!stream ? (
                                     <button className="btn btn-primary btn-block" onClick={startCamera} id="start-camera">
-                                        📷 Open Camera
+                                        Open Camera
                                     </button>
                                 ) : (
                                     <button className="btn btn-primary btn-block" onClick={captureFace} id="capture-face">
-                                        📸 Capture Photo
+                                        Capture Photo
                                     </button>
                                 )}
                             </div>
@@ -189,7 +189,7 @@ function VerificationFlow({ onComplete }) {
             {step === 2 && (
                 <div className="card animate-fade-in">
                     <h3 style={{ fontSize: 'var(--font-xl)', fontWeight: 700, marginBottom: 'var(--space-2)' }}>
-                        🪪 ID Document Verification
+                        ID Document Verification
                     </h3>
                     <p style={{ color: 'var(--gray-500)', fontSize: 'var(--font-sm)', marginBottom: 'var(--space-4)' }}>
                         Upload a clear photo of your South African ID, passport, or driver's license.
@@ -201,7 +201,7 @@ function VerificationFlow({ onComplete }) {
                             onClick={() => fileInputRef.current?.click()}
                             id="upload-zone"
                         >
-                            <div className="upload-zone-icon">📄</div>
+                            <div className="upload-zone-icon">+</div>
                             <div className="upload-zone-text">Click to upload your ID document</div>
                             <div className="upload-zone-hint">JPG, PNG or PDF • Max 10MB</div>
                             <input
@@ -243,7 +243,7 @@ function VerificationFlow({ onComplete }) {
             {/* Step 3: Complete */}
             {step === 3 && (
                 <div className="card animate-fade-in" style={{ textAlign: 'center' }}>
-                    <div style={{ fontSize: '4rem', marginBottom: 'var(--space-4)' }}>🎉</div>
+                    <div style={{ fontSize: '4rem', marginBottom: 'var(--space-4)' }}></div>
                     <h3 style={{ fontSize: 'var(--font-xl)', fontWeight: 700, marginBottom: 'var(--space-2)' }}>
                         Verification Complete!
                     </h3>
@@ -251,7 +251,7 @@ function VerificationFlow({ onComplete }) {
                         You are now a verified SafeHer member. You can start using all safety features.
                     </p>
                     <a href="/" className="btn btn-primary btn-lg" id="go-to-map">
-                        🗺️ Go to Map
+                        Go to Map
                     </a>
                 </div>
             )}

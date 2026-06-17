@@ -18,7 +18,7 @@ function ProtectedRoute({ children }) {
 
   if (loading) {
     return (
-      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', minHeight: '100vh', background: 'var(--pink-50)' }}>
+      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', minHeight: '100vh', background: 'var(--green-50)' }}>
         <div style={{ textAlign: 'center' }}>
           <div className="spinner" style={{ margin: '0 auto var(--space-4)' }} />
           <p style={{ color: 'var(--gray-500)', fontFamily: 'var(--font-family)' }}>Loading SafeHer...</p>
